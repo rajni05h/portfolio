@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #249D9F;
+    color: #333;
+    line-height: 1.6;
+}
+
+.logo{
+    color: white;
+}
+
+
+header {
+    background: #1f2933;
+    color: #4f6da0;
+    padding: 15px 0;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: #f5f7fa;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #1f2933;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 10px 0 20px;
+    color: #555;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 10px 25px;
+    border: 1px solid #1f2933;
+    color: #1f2933;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background: #1f2933;
+    color: #fff;
+}
+
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #1f2933;
+}
+
+.light {
+    .light {
+    background: color: #249D9F;
+    border-top: 1px solid #d0d9e8;
+}
+
+
+}
+
+
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skills span {
+    border: 1px solid #ccc;
+    padding: 8px 18px;
+    font-size: 14px;
+    color: #333;
+}
+
+
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project {
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 260px;
+    text-align: left;
+}
+
+.project h3 {
+    margin-bottom: 10px;
+    color: #1f2933;
+}
+
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background: #1f2933;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+
+footer {
+    background: #1f2933;
+    color: #ccc;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #1f2933;
+    margin-bottom: 20px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-icons a {
+    color: #ccc;
+    font-size: 20px;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}
